@@ -1,0 +1,6 @@
+data/
+site/
+node_modules/
+.claude/
+旧版_*/
+*.log
